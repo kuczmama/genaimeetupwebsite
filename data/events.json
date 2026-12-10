@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "https://www.meetup.com/gen-ai/events/ical/",
-  "refreshedAt": "2026-12-09T16:34:08Z",
+  "refreshedAt": "2026-12-10T06:50:56Z",
   "events": [
     {
       "id": "event_317522752@meetup.com",
@@ -31,9 +31,9 @@
       "endsAt": "2026-12-25T05:00:00Z"
     },
     {
-      "id": "event_btzsbvyjcqbpc@meetup.com",
+      "id": "event_317763422@meetup.com",
       "title": "Generative AI Social",
-      "url": "https://www.meetup.com/gen-ai/events/btzsbvyjcqbpc/",
+      "url": "https://www.meetup.com/gen-ai/events/317763422/",
       "startsAt": "2027-01-01T03:00:00Z",
       "timeZone": "America/Los_Angeles",
       "location": "",
