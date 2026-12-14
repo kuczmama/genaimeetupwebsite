@@ -1,7 +1,16 @@
 {
   "source": "https://genaipod.substack.com/feed",
-  "updatedAt": "2026-12-13T13:22:47Z",
+  "updatedAt": "2026-12-14T05:01:51Z",
   "articles": [
+    {
+      "title": "How long does a Rust rewrite take with AI?",
+      "url": "https://genaipod.substack.com/p/migration-factory",
+      "published": "2026-12-14T00:01:54Z",
+      "description": "How teams migrated production apps to Rust with AI in 2026",
+      "thumbnail": "https://substack-post-media.s3.amazonaws.com/public/images/9a193638-d3e6-43cb-9724-73031470ff4b_2400x1260.png",
+      "localThumbnail": "assets/editorial/substack-migration-factory-170b0e39adfd.jpg",
+      "localThumbnailSource": "https://substackcdn.com/image/fetch/w_960,c_limit,f_jpg,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9a193638-d3e6-43cb-9724-73031470ff4b_2400x1260.png"
+    },
     {
       "title": "How Much of a Job Search Can You Hand to AI Agents?",
       "url": "https://genaipod.substack.com/p/ai-job-search",
@@ -10,15 +19,6 @@
       "thumbnail": "https://substack-post-media.s3.amazonaws.com/public/images/7732f31d-5389-4e1e-8c60-37f1eecec6da_1200x630.png",
       "localThumbnail": "assets/editorial/substack-ai-job-search-3f55e3ac8109.jpg",
       "localThumbnailSource": "https://substackcdn.com/image/fetch/w_960,c_limit,f_jpg,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7732f31d-5389-4e1e-8c60-37f1eecec6da_1200x630.png"
-    },
-    {
-      "title": "I owed half a million on margin, so I built my own AI financial advisor",
-      "url": "https://genaipod.substack.com/p/personal-finance",
-      "published": "2026-10-01T13:45:50Z",
-      "description": "I'm sharing the holistic personal finance system I built over the last several weeks, and the skills to build your own.",
-      "thumbnail": "https://substack-post-media.s3.amazonaws.com/public/images/0bb8a82e-18a7-478c-93b2-eae10276281e_1672x941.png",
-      "localThumbnail": "assets/editorial/substack-personal-finance-2f8901e097c1.jpg",
-      "localThumbnailSource": "https://substackcdn.com/image/fetch/w_960,c_limit,f_jpg,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0bb8a82e-18a7-478c-93b2-eae10276281e_1672x941.png"
     }
   ]
 }
