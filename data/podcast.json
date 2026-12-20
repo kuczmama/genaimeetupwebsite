@@ -1,12 +1,12 @@
 {
   "sourceUrl": "https://podcast.genaimeetup.com/feed.xml",
-  "updatedAt": "2026-12-20T08:04:00Z",
+  "updatedAt": "2026-12-20T14:30:16Z",
   "latestEpisode": {
-    "title": "We need to talk about Nvidia",
-    "url": "https://podcast.genaimeetup.com/e/we-need-to-talk-about-nvidia/",
-    "publishedAt": "2026-11-15T12:29:34Z",
-    "durationSeconds": 6052,
-    "description": "In this episode of the Gen AI Meetup podcast, we break down the Jensen Huang exodus from Nvidia: the timeline, the affair and spy allegations, what it could mean for Nvidia stock and the AI trade, and who might…",
-    "embedUrl": "https://www.podbean.com/player-v2/?i=p2cf9-1bb047e&share=0&download=0&rtl=0&fonts=Arial&skin=1&font-color=auto&logo_link=none&btn-skin=b92358&size=150"
+    "title": "Our predictions for 2027",
+    "url": "https://podcast.genaimeetup.com/e/our-predictions-for-2027/",
+    "publishedAt": "2026-12-20T10:49:08Z",
+    "durationSeconds": 6481,
+    "description": "In this special year-end edition of the Gen AI Meetup Podcast, Mark and Shashank skip the weekly news to hold themselves accountable for the AI predictions they made back in April 2025. We look at where the world…",
+    "embedUrl": "https://www.podbean.com/player-v2/?i=gxzr7-1be182e&share=0&download=0&rtl=0&fonts=Arial&skin=1&font-color=auto&logo_link=none&btn-skin=b92358&size=150"
   }
 }

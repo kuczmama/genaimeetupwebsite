@@ -1,8 +1,18 @@
 {
-  "updatedAt": "2026-12-20T08:04:00Z",
+  "updatedAt": "2026-12-20T14:30:15Z",
   "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCnQGeStcP1YuF9mmNSue8dw",
   "channelId": "UCnQGeStcP1YuF9mmNSue8dw",
   "videos": [
+    {
+      "id": "1jmIzRkLYZ8",
+      "title": "Our predictions for 2027",
+      "published": "2026-12-20T11:18:30Z",
+      "url": "https://www.youtube.com/watch?v=1jmIzRkLYZ8",
+      "thumbnail": "https://i2.ytimg.com/vi/1jmIzRkLYZ8/hqdefault.jpg",
+      "isShort": false,
+      "localThumbnail": "assets/editorial/youtube-1jmIzRkLYZ8-maxresdefault.jpg",
+      "localThumbnailSource": "https://i.ytimg.com/vi/1jmIzRkLYZ8/maxresdefault.jpg"
+    },
     {
       "id": "mbb8_GPmYxw",
       "title": "Jensen Huang steps down as Nvidia CEO",
@@ -35,9 +45,7 @@
       "published": "2026-10-20T20:43:10Z",
       "url": "https://www.youtube.com/watch?v=mt4qfLVVh9g",
       "thumbnail": "https://i2.ytimg.com/vi/mt4qfLVVh9g/hqdefault.jpg",
-      "isShort": false,
-      "localThumbnail": "assets/editorial/youtube-mt4qfLVVh9g-maxresdefault.jpg",
-      "localThumbnailSource": "https://i.ytimg.com/vi/mt4qfLVVh9g/maxresdefault.jpg"
+      "isShort": false
     },
     {
       "id": "LGOAQZbvJ28",
@@ -118,14 +126,6 @@
       "url": "https://www.youtube.com/watch?v=maLpeAA_6gg",
       "thumbnail": "https://i2.ytimg.com/vi/maLpeAA_6gg/hqdefault.jpg",
       "isShort": false
-    },
-    {
-      "id": "HWqz-AUXDoc",
-      "title": "I Stopped Reading My YouTube Charts and Just Asked",
-      "published": "2026-06-18T17:37:38Z",
-      "url": "https://www.youtube.com/shorts/HWqz-AUXDoc",
-      "thumbnail": "https://i1.ytimg.com/vi/HWqz-AUXDoc/hqdefault.jpg",
-      "isShort": true
     }
   ]
 }
